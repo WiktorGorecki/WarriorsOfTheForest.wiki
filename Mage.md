@@ -1,0 +1,1 @@
+Mage is the smart boy. He can teleport thru walls. He casts powerful fireballs.
