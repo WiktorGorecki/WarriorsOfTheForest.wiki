@@ -1,0 +1,1 @@
+Warrior is the basic class you can choose in the game. He can only deal mele damage.
